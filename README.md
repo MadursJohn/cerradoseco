@@ -11,14 +11,17 @@ This repository hosts the official **nutritional information pages** for all Cer
 ## 🌿 Our Wines
 
 ### Branco
+2026 · Escolha (QR no rótulo): https://madursjohn.github.io/cerradoseco/vinho-branco-escolha-2026.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_branco_2025.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_branco_2026.html
 ### Tinto 
+2026 · Reserva (QR no rótulo): https://madursjohn.github.io/cerradoseco/vinho-tinto-reserva-2026.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_tinto_2025.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_tinto_garrafao.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_tinto_garrafao_2026.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_tinto_garrafa_2026.html
 ### Rosado
+2026 · Escolha (QR no rótulo): https://madursjohn.github.io/cerradoseco/vinho-rosado-escolha-2026.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_rosado_2025.html
 https://madursjohn.github.io/cerradoseco/nutritional_info_rosado_2026.html
 
